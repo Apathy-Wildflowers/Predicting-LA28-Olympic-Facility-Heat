@@ -1,6 +1,7 @@
 # Predicting LA28 Olympic Facility Heat
 
 <img width="1200" height="675" alt="Los-Angeles-Memorial-Coliseum-2_Photo-Credit-LA-Coliseum" src="https://github.com/user-attachments/assets/40d26d68-f2a6-4857-ae5f-2928164c230b" />
+Photo from [NBC Los Angeles](https://www.nbclosangeles.com/news/local/los-angeles-memorial-coliseum-will-celebrate-its-centennial-anniversary-with-a-bang-in-2023/2974144/)
 
 # About
 The purpose of this repository is to predict the relative heat during summer of the LA28 Olympic Facilities using Python. This analysis is done to better understand trends heat of these Olympic venues and inform which venues should be focused on for heat mitigation measures.

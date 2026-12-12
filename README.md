@@ -7,7 +7,7 @@ Photo from [NBC Los Angeles](https://www.nbclosangeles.com/news/local/los-angele
 The purpose of this repository is to predict the relative heat during summer of the LA28 Olympic Facilities using Python. This analysis is done to better understand trends heat of these Olympic venues and inform which venues should be focused on for heat mitigation measures.
 
 # Repository Structure
-This repository is organized as shown below:
+This repository is organized as shown below:\
 Predicting-LA28-Olympic-Facility-Heat
 -.gitignore
 -LICENSE

@@ -8,9 +8,7 @@ The purpose of this repository is to predict the relative heat during summer of 
 
 # Repository Structure
 This repository is organized as shown below:
-**Predicting-LA28-Olympic-Facility-Heat**
--data
-  -
+Predicting-LA28-Olympic-Facility-Heat
 -.gitignore
 -LICENSE
 -OlympicHeat.ipynb
